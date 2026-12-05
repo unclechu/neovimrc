@@ -53,10 +53,10 @@
         "homepage": "https://docs.cider.mx/cider-nrepl",
         "owner": "clojure-emacs",
         "repo": "cider-nrepl",
-        "rev": "8c100c6484b5b7f84a8f5c9a5c08db90cf745454",
-        "sha256": "1dwmcbdafgxg33y6k67jr86jbzz3c7nvvq3ijh0ahh0c4l187wfg",
+        "rev": "622fc8acb5d4a807f1d7ecb7493df45acefd142a",
+        "sha256": "0qna1b3pgqpzn1c4fk1qjrdhqaj30m5hf3081rqvb20y36249zga",
         "type": "tarball",
-        "url": "https://github.com/clojure-emacs/cider-nrepl/archive/8c100c6484b5b7f84a8f5c9a5c08db90cf745454.tar.gz",
+        "url": "https://github.com/clojure-emacs/cider-nrepl/archive/622fc8acb5d4a807f1d7ecb7493df45acefd142a.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "confetti-vim-syntax": {
@@ -65,10 +65,10 @@
         "homepage": "https://github.com/hgs3/confetti",
         "owner": "unclechu",
         "repo": "confetti-vim-syntax",
-        "rev": "1b902d788f2262d2e3fe838493cc5df4afafce60",
-        "sha256": "0613hgxxw1scx5h349lnlkzd2q3i20213zii71c58wzwax5j4msr",
+        "rev": "5a79443c09076bab8e0bd5fa046149948ab171aa",
+        "sha256": "1hl171fc4kdr0209p9935y0qszmd0iprp9x2qx31yn4sg69p2c13",
         "type": "tarball",
-        "url": "https://github.com/unclechu/confetti-vim-syntax/archive/1b902d788f2262d2e3fe838493cc5df4afafce60.tar.gz",
+        "url": "https://github.com/unclechu/confetti-vim-syntax/archive/5a79443c09076bab8e0bd5fa046149948ab171aa.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "ctrlsf.vim": {
@@ -233,10 +233,10 @@
         "homepage": "",
         "owner": "tiagovla",
         "repo": "tokyodark.nvim",
-        "rev": "659aff3c73dc2e0159314050a81671f0b2eaad01",
-        "sha256": "0lnw713c1677nrwn36awc2lnwxrnj66i9glmd5zplarhymxfyysc",
+        "rev": "d641d15fd1007649d1a9b35876ae05a2e1bde1df",
+        "sha256": "1cansgf1f875phz85vydh96sdcqsy0v37za4za1bbmkd0c3049yd",
         "type": "tarball",
-        "url": "https://github.com/tiagovla/tokyodark.nvim/archive/659aff3c73dc2e0159314050a81671f0b2eaad01.tar.gz",
+        "url": "https://github.com/tiagovla/tokyodark.nvim/archive/d641d15fd1007649d1a9b35876ae05a2e1bde1df.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "tomorrow-theme": {
@@ -257,10 +257,10 @@
         "homepage": "https://tree-sitter.github.io/tree-sitter/",
         "owner": "unclechu",
         "repo": "tree-sitter-confetti",
-        "rev": "0b577805a20b3c5acbc220e391de2a606a93ae1c",
-        "sha256": "0pnqqvlmppan07mn1zyvfzxx0ny8i5y9nfczkll9h9caa0a43fz8",
+        "rev": "ae3059ced17cff4d42c10a024da254203689456f",
+        "sha256": "0wq8c4knxmg843xji6r0fg76rxmv3dvk1q1q8d9pz5k3vqmq5z60",
         "type": "tarball",
-        "url": "https://github.com/unclechu/tree-sitter-confetti/archive/0b577805a20b3c5acbc220e391de2a606a93ae1c.tar.gz",
+        "url": "https://github.com/unclechu/tree-sitter-confetti/archive/ae3059ced17cff4d42c10a024da254203689456f.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "twilight": {
@@ -317,10 +317,10 @@
         "homepage": "",
         "owner": "vim-ctrlspace",
         "repo": "vim-ctrlspace",
-        "rev": "e2a561ab3e2d6f3e6e95536d4bf58048abcf4709",
-        "sha256": "078467z6w481kpy13qcq7z90j4vrvy4afq5psxlsdwkiamqsc4y4",
+        "rev": "959e4c1f7ad5df1ee824057c124844b3ffe5aa5c",
+        "sha256": "1v5xkjad5mgfz98j02hc6n6sbjd739lljxr4h1r50qr9g9vgjkwg",
         "type": "tarball",
-        "url": "https://github.com/vim-ctrlspace/vim-ctrlspace/archive/e2a561ab3e2d6f3e6e95536d4bf58048abcf4709.tar.gz",
+        "url": "https://github.com/vim-ctrlspace/vim-ctrlspace/archive/959e4c1f7ad5df1ee824057c124844b3ffe5aa5c.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "vim-distinguished": {
