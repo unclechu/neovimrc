@@ -53,10 +53,10 @@
         "homepage": "https://docs.cider.mx/cider-nrepl",
         "owner": "clojure-emacs",
         "repo": "cider-nrepl",
-        "rev": "622fc8acb5d4a807f1d7ecb7493df45acefd142a",
-        "sha256": "0qna1b3pgqpzn1c4fk1qjrdhqaj30m5hf3081rqvb20y36249zga",
+        "rev": "1b60adc806741e0d8514a1c5389d6e359e5ac39b",
+        "sha256": "0mlzv7v4nx0analygz0l1cmm1cw3w86ai9kgjc24yy0zad1qkg24",
         "type": "tarball",
-        "url": "https://github.com/clojure-emacs/cider-nrepl/archive/622fc8acb5d4a807f1d7ecb7493df45acefd142a.tar.gz",
+        "url": "https://github.com/clojure-emacs/cider-nrepl/archive/1b60adc806741e0d8514a1c5389d6e359e5ac39b.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "confetti-vim-syntax": {
