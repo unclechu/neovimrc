@@ -35,6 +35,9 @@ aug my#filetype_hooks | au!
 
 	au FileType Makefile setl noet
 
+	" No ASCII-art auto-indentation for Lisp.
+	au FileType lisp,scheme setl nolisp
+
 	fu! s:highlight_haskell_qm_interpolation_blocks()
 		sy match haskellQMStr "." containedin=haskellQM contained
 
