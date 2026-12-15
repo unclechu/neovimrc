@@ -263,6 +263,18 @@
         "url": "https://github.com/unclechu/tree-sitter-confetti/archive/ae3059ced17cff4d42c10a024da254203689456f.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
+    "tree-sitter-raku": {
+        "branch": "main",
+        "description": "    A fork of tree-sitter-perl adapted to provide improved Raku language grammar and syntax highlighting for the Helix editor.",
+        "homepage": "",
+        "owner": "acrion",
+        "repo": "tree-sitter-raku",
+        "rev": "5031abc857f35ae5d8b7579ceab1f83aed646db8",
+        "sha256": "0yfvk5gycaxz5pkpyc48p1g0kksrj8jdz758k4k9n86m5c6pjw2s",
+        "type": "tarball",
+        "url": "https://github.com/acrion/tree-sitter-raku/archive/5031abc857f35ae5d8b7579ceab1f83aed646db8.tar.gz",
+        "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
+    },
     "twilight": {
         "branch": "master",
         "description": "A clone of Textmates twilight scheme",

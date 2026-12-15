@@ -9,6 +9,7 @@
 # This module is intended to be called with ‘nixpkgs.callPackage’
 { callPackage
 , vimPlugins
+, tree-sitter
 }:
 
 let
@@ -16,6 +17,20 @@ let
   tree-sitter-confetti-source = import plugin-overrides.tree-sitter-confetti;
   tree-sitter-confetti = callPackage tree-sitter-confetti-source {};
   inherit (tree-sitter-confetti) tree-sitter-confetti-grammar;
+
+  tree-sitter-raku-grammar = tree-sitter.buildGrammar {
+    language = "raku";
+    version = "1.0.0";
+    src = plugin-overrides.tree-sitter-raku;
+
+    generate = true;
+
+    # Fix compatibility with glibc >= 2.43 and C23.
+    postPatch = ''
+      substituteInPlace src/tsp_unicode.h \
+        --replace-fail '#include "bsearch.h"' '#include <stdlib.h>'
+    '';
+  };
 
   treesitter = vimPlugins.nvim-treesitter.withPlugins (tsPlugins: [
     # Code
@@ -34,6 +49,7 @@ let
     # Scripting
     tsPlugins.lua
     tsPlugins.perl
+    tree-sitter-raku-grammar
     tsPlugins.python
     tsPlugins.ruby
     tsPlugins.jq
