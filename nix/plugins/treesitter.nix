@@ -49,7 +49,7 @@ let
     # Scripting
     tsPlugins.lua
     tsPlugins.perl
-    tree-sitter-raku-grammar
+    # tree-sitter-raku-grammar
     tsPlugins.python
     tsPlugins.ruby
     tsPlugins.jq
