@@ -191,6 +191,18 @@
         "url": "https://github.com/vim-scripts/railscasts/archive/4e32f0421ef099ba86b66dbe65f0cf5a6a1d7e7f.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
+    "rexylic-tree-sitter-raku": {
+        "branch": "main",
+        "description": "VIBE CODED Raku grammar for tree-sitter",
+        "homepage": null,
+        "owner": "rexylic",
+        "repo": "tree-sitter-raku",
+        "rev": "d87d0b8e1ff027aee4ac4891d3d13e6ad5efd8ec",
+        "sha256": "1n8jp6p005l4z8pdcnj43fllrv0sryjalibcpi7v1maqlm7ffcpm",
+        "type": "tarball",
+        "url": "https://github.com/rexylic/tree-sitter-raku/archive/d87d0b8e1ff027aee4ac4891d3d13e6ad5efd8ec.tar.gz",
+        "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
+    },
     "solarized-osaka.nvim": {
         "branch": "main",
         "description": "🏯 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins.",

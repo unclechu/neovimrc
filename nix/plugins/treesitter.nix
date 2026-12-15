@@ -32,6 +32,14 @@ let
     '';
   };
 
+  rexylic-tree-sitter-raku-grammar = tree-sitter.buildGrammar {
+    language = "raku";
+    version = "0.1.0";
+    src = plugin-overrides.rexylic-tree-sitter-raku;
+
+    generate = true;
+  };
+
   treesitter = vimPlugins.nvim-treesitter.withPlugins (tsPlugins: [
     # Code
     tsPlugins.haskell
@@ -50,6 +58,7 @@ let
     tsPlugins.lua
     tsPlugins.perl
     # tree-sitter-raku-grammar
+    rexylic-tree-sitter-raku-grammar
     tsPlugins.python
     tsPlugins.ruby
     tsPlugins.jq
