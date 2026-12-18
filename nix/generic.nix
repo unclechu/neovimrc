@@ -17,8 +17,29 @@ let sources = import ./sources.nix; in
 , neovim-unwrapped
 , wrapNeovimUnstable
 
+, fetchpatch
+
+# Fix broken rendering after re-attching a GUI to a headless Neovim server.
+# https://github.com/neovim/neovim/pull/42667
+, neovim-patch-multigrid-ui-attach-resend-grids-fix ?
+    fetchpatch {
+      url = "https://github.com/neovim/neovim/commit/13592a2bfd8334f8e07c2b3cf093fba19b21c801.patch";
+
+      # Only apply the actual fix, not the upstream tests.
+      includes = [ "src/nvim/ui.c" ];
+
+      hash = "sha256-YllWUoSAZBUs0s8q2mWrMyBobSIuLIBYia2gUxfVQPg=";
+    }
+
+, neovim-patched ?
+    neovim-unwrapped.overrideAttrs (old: {
+      patches = (old.patches or []) ++ [
+        neovim-patch-multigrid-ui-attach-resend-grids-fix
+      ];
+    })
+
 # This helper was removed in later nixpkgs releases
-, makeNeovim ? config: wrapNeovimUnstable neovim-unwrapped config
+, makeNeovim ? config: wrapNeovimUnstable neovim-patched config
 
 # --- Stuff that is not coming from the nixpkgs ---
 

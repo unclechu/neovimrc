@@ -4,6 +4,12 @@
 " GUI-specific configuration for Neovim.
 
 
+" Fix issues with Neovide reconnecting to a headless Noevim server after detaching
+if exists('g:neovide') && get(g:, 'wenzels_neovide_ginit_loaded', 0)
+	finish
+endif
+
+
 " Applying local additional config
 let g:local_guirc_pre = $HOME . '/.neovimrc-gui-local-pre'
 if filereadable(g:local_guirc_pre) | exe 'so ' . g:local_guirc_pre | en
@@ -233,3 +239,5 @@ endf
 " Applying local additional config
 let g:local_guirc_post = $HOME . '/.neovimrc-gui-local-post'
 if filereadable(g:local_guirc_post) | exe 'so ' . g:local_guirc_post | en
+
+if exists('g:neovide') | let g:wenzels_neovide_ginit_loaded = 1 | endif
